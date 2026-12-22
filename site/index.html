@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krypton · Progetta trascinando. Il codice è tuo.</title>
+  <meta name="description" content="Krypton è un editor visuale di siti web: trascini elementi e blocchi, e ottieni file HTML e CSS veri, tuoi. Con motori per HTML, JavaScript, Node.js e presto PHP e React.">
+  <meta property="og:title" content="Krypton · Progetta trascinando. Il codice è tuo.">
+  <meta property="og:description" content="Editor visuale di siti web per Windows, macOS e Linux: trascini, e il codice si scrive da solo.">
+  <meta property="og:image" content="assets/editor.webp">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="./"><img src="assets/logo.png" alt=""><span>Krypton</span></a>
+      <nav class="nav__links">
+        <a href="#funzioni">Funzioni</a>
+        <a href="#motori">Motori</a>
+        <a href="changelog.html">Novità</a>
+      </nav>
+      <a class="btn btn--small btn--primary" href="#download">Scarica</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="glow glow--a"></div><div class="glow glow--b"></div>
+      <div class="wrap hero__in">
+        <div class="hero__text">
+          <span class="pill">{{VERSION}} · Windows · macOS · Linux</span>
+          <h1>Progetta trascinando.<br><span class="grad">Il codice è tuo.</span></h1>
+          <p class="lead">Krypton è un editor visuale di siti web. Trascini elementi e blocchi, scegli colori e caratteri, e intanto si scrivono file HTML e CSS veri: puliti, leggibili, pronti da pubblicare dove vuoi.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--big" href="#download" id="hero-download">Scarica Krypton</a>
+            <a class="btn btn--big" href="#funzioni">Scopri come funziona</a>
+          </div>
+          <p class="muted small">Gratis con il motore HTML Statico. I tuoi progetti restano sul tuo computer.</p>
+        </div>
+        <div class="hero__video">
+          <video src="assets/promo.mp4" poster="assets/promo.jpg" autoplay muted loop playsinline></video>
+        </div>
+      </div>
+      <div class="wrap">
+        <figure class="shot shot--hero"><img src="assets/editor.webp" alt="L'editor di Krypton con il sito di un ristorante" width="1600" height="1000"></figure>
+      </div>
+    </section>
+
+    <section class="section" id="funzioni">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="eyebrow">Funzioni</span>
+          <h2>Tutto quello che serve per un sito, <span class="grad">senza scrivere codice</span>.</h2>
+          <p class="lead">E quando vuoi metterci le mani, il codice è lì, accanto al design, sempre allineato.</p>
+        </header>
+
+        <div class="feature">
+          <div class="feature__text">
+            <h3>Trascina, ed è fatto</h3>
+            <p>Sezioni pronte da trascinare sulla pagina: intestazioni, hero, prezzi, FAQ, galleria, recensioni, orari, mappa, listino. Ogni blocco è fatto di elementi che modifichi uno per uno, con doppio clic sui testi.</p>
+          </div>
+          <figure class="shot"><img src="assets/blocchi.webp" alt="I blocchi pronti e una sezione aggiunta alla pagina" loading="lazy"></figure>
+        </div>
+
+        <div class="feature feature--rev">
+          <div class="feature__text">
+            <h3>Il codice si scrive da solo</h3>
+            <p>Con la vista Diviso vedi il design e il codice insieme. Cambi un colore o sposti un elemento e l'HTML si aggiorna; correggi il codice e la pagina cambia. Le parti scritte a mano non vengono mai riscritte.</p>
+          </div>
+          <figure class="shot"><img src="assets/codice.webp" alt="Vista divisa con pagina e codice HTML" loading="lazy"></figure>
+        </div>
+
+        <div class="feature">
+          <div class="feature__text">
+            <h3>Perfetto su ogni schermo</h3>
+            <p>Passi da computer a tablet a telefono con un clic e imposti gli stili per ogni dispositivo. Con l'anteprima sul telefono inquadri un QR code e vedi il sito vero, che si aggiorna mentre lavori.</p>
+          </div>
+          <figure class="shot shot--phone"><img src="assets/telefono.webp" alt="Il sito visto su telefono" loading="lazy"></figure>
+        </div>
+
+        <div class="grid">
+          <div class="card"><b>Modelli pronti</b><p>Ristorante, negozio, studio, evento, curriculum: siti completi da personalizzare.</p></div>
+          <div class="card"><b>Esporti dove vuoi</b><p>Cartella o zip, con CSS ripulito, immagini ottimizzate, SEO e sitemap.</p></div>
+          <div class="card"><b>Punti di ripristino</b><p>Krypton salva copie del progetto mentre lavori: torni indietro con un clic.</p></div>
+          <div class="card"><b>Stile del sito</b><p>Colori, caratteri e palette in un posto solo, con tema scuro automatico.</p></div>
+          <div class="card"><b>Cerca e sostituisci</b><p>Cambia testi, link e colori in tutte le pagine in una volta.</p></div>
+          <div class="card"><b>Guida completa</b><p>Una guida con schermate per l'app e per ogni motore, in italiano.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="motori">
+      <div class="wrap">
+        <header class="section__head">
+          <span class="eyebrow">Motori</span>
+          <h2>Un motore <span class="grad">per ogni progetto</span>.</h2>
+          <p class="lead">Ogni motore porta il suo editor e produce il tipo di progetto giusto. I nuovi motori ereditano tutto da quelli che ci sono già.</p>
+        </header>
+        <div class="engines">
+          <div class="engine"><i>&lt;/&gt;</i><div><b>HTML Statico</b><small>HTML + CSS</small><p>Pagine veloci senza JavaScript né framework. Gratis.</p></div><span class="tag">Gratis</span></div>
+          <div class="engine"><i>{ }</i><div><b>HTML Interattivo</b><small>HTML + CSS + JS</small><p>Script per pagina, librerie e elementi interattivi come schede, carosello e popup.</p></div></div>
+          <div class="engine"><i>API</i><div><b>Server API</b><small>Node.js</small><p>Rotte, metodi e risposte JSON per il tuo server, senza librerie da installare.</p></div></div>
+          <div class="engine engine--soon"><i>php</i><div><b>PHP</b><small>Siti dinamici</small><p>Pagine PHP, parti comuni e moduli che funzionano davvero.</p></div><span class="tag tag--soon">Presto</span></div>
+          <div class="engine engine--soon"><i>⚛</i><div><b>React</b><small>Componenti</small><p>Applicazioni React progettate a componenti, con l'editor visuale.</p></div><span class="tag tag--soon">Presto</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="novita">
+      <div class="wrap">
+        <header class="section__head section__head--row">
+          <div><span class="eyebrow">Novità</span><h2>Le ultime versioni</h2></div>
+          <a class="btn" href="changelog.html">Tutte le novità →</a>
+        </header>
+        <div class="news-grid">{{NEWS}}</div>
+      </div>
+    </section>
+
+    <section class="section section--download" id="download">
+      <div class="glow glow--c"></div>
+      <div class="wrap">
+        <header class="section__head section__head--center">
+          <span class="eyebrow">Scarica</span>
+          <h2>Inizia oggi, <span class="grad">è gratis</span>.</h2>
+          <p class="lead">{{VERSION}}. Krypton si aggiorna da solo su Windows e Linux.</p>
+        </header>
+        <div class="downloads">{{DOWNLOADS}}</div>
+        <details class="howto">
+          <summary>Al primo avvio compare un avviso di sicurezza?</summary>
+          <p>Krypton non è ancora firmato con un certificato, quindi il sistema lo segnala la prima volta.</p>
+          <ul>
+            <li><b>Windows</b>: nella finestra di SmartScreen clicca <em>Ulteriori informazioni</em> e poi <em>Esegui comunque</em>.</li>
+            <li><b>macOS</b>: apri il file .dmg, trascina Krypton in Applicazioni, poi clic destro sull'app → <em>Apri</em>. Su macOS le nuove versioni si scaricano da questa pagina.</li>
+            <li><b>Linux</b>: rendi eseguibile il file (<code>chmod +x Krypton-Linux-*.AppImage</code>) e aprilo.</li>
+          </ul>
+        </details>
+        <p class="center small muted">Tutte le versioni e i file sono anche su <a href="{{RELEASES_URL}}">GitHub</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <a class="brand" href="./"><img src="assets/logo.png" alt=""><span>Krypton</span></a>
+      <span class="muted small">© {{YEAR}} Krypton · Davide Palmieri</span>
+      <nav><a href="changelog.html">Novità</a><a href="{{RELEASES_URL}}">Versioni</a></nav>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

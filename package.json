@@ -1,0 +1,13 @@
+{
+  "name": "krypton-releases-site",
+  "private": true,
+  "type": "module",
+  "description": "Sito di Krypton (GitHub Pages): panoramica, download e changelog",
+  "scripts": {
+    "build": "node scripts/build-site.mjs",
+    "serve": "node scripts/build-site.mjs && npx --yes serve _site"
+  },
+  "dependencies": {
+    "marked": "^15.0.0"
+  }
+}

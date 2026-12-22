@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Novità · Krypton</title>
+  <meta name="description" content="Tutte le versioni di Krypton e le loro novità.">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav__in">
+      <a class="brand" href="./"><img src="assets/logo.png" alt=""><span>Krypton</span></a>
+      <nav class="nav__links">
+        <a href="./#funzioni">Funzioni</a>
+        <a href="./#motori">Motori</a>
+        <a href="changelog.html" aria-current="page">Novità</a>
+      </nav>
+      <a class="btn btn--small btn--primary" href="./#download">Scarica</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="glow glow--a"></div>
+      <div class="wrap">
+        <span class="eyebrow">Changelog</span>
+        <h1>Le novità di <span class="grad">Krypton</span></h1>
+        <p class="lead">Ogni versione, con quello che cambia. Su Windows e Linux l'app si aggiorna da sola.</p>
+      </div>
+    </section>
+    <section class="section section--tight">
+      <div class="wrap releases">{{CHANGELOG}}</div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <a class="brand" href="./"><img src="assets/logo.png" alt=""><span>Krypton</span></a>
+      <span class="muted small">© {{YEAR}} Krypton · Davide Palmieri</span>
+      <nav><a href="./">Home</a><a href="{{RELEASES_URL}}">Versioni</a></nav>
+    </div>
+  </footer>
+</body>
+</html>
