@@ -1,0 +1,14 @@
+# Segnala che una release è stata pubblicata, modificata o tolta.
+# Il workflow «Sito» parte dopo questo con workflow_run, che gira sempre dal branch main:
+# lanciato direttamente dalla release girerebbe dal tag, e GitHub Pages non accetta deploy dai tag.
+name: Nuova versione
+
+on:
+  release:
+    types: [published, edited, deleted]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Release ${{ github.event.release.tag_name }} (${{ github.event.action }})"

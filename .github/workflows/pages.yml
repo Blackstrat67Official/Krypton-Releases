@@ -1,13 +1,16 @@
 # Rigenera e pubblica il sito su GitHub Pages:
 # quando cambiano sito o changelog, quando esce una nuova versione, oppure a mano da Actions.
+# Gira sempre dal branch main (Pages non accetta deploy dai tag).
 name: Sito
 
 on:
   push:
     branches: [main]
     paths: ['site/**', 'changelogs/**', 'scripts/**', 'package.json', '.github/workflows/pages.yml']
-  release:
-    types: [published, edited, deleted]
+  # dopo ogni release (vedi release-event.yml)
+  workflow_run:
+    workflows: ['Nuova versione']
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 20
