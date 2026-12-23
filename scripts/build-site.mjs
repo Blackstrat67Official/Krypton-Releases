@@ -83,7 +83,7 @@ function downloads(latest) {
     const action = a
       ? `<a class="btn btn--primary" href="${esc(a.browser_download_url)}" data-platform="${p.id}">Scarica <small>${mb(a.size)}</small></a>`
       : '<span class="btn btn--disabled">Presto disponibile</span>'
-    return `<div class="dl" data-os="${p.id}"><span class="dl__icon">${ICONS[p.id]}</span><strong>${p.name}</strong><small>${p.note}</small>${action}</div>`
+    return `<div class="dl" data-os="${p.id}"><span class="dl__icon">${ICONS[p.id]}</span><strong>${p.name}</strong><small>${p.note}</small>${action}<a class="dl__how" href="#primo-avvio">Come aprirlo la prima volta</a></div>`
   }).join('\n')
 }
 

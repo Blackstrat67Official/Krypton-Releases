@@ -126,15 +126,38 @@
           <p class="lead">{{VERSION}}. Krypton si aggiorna da solo su Windows e Linux.</p>
         </header>
         <div class="downloads">{{DOWNLOADS}}</div>
-        <details class="howto">
-          <summary>Al primo avvio compare un avviso di sicurezza?</summary>
-          <p>Krypton non è ancora firmato con un certificato, quindi il sistema lo segnala la prima volta.</p>
-          <ul>
-            <li><b>Windows</b>: nella finestra di SmartScreen clicca <em>Ulteriori informazioni</em> e poi <em>Esegui comunque</em>.</li>
-            <li><b>macOS</b>: apri il file .dmg, trascina Krypton in Applicazioni, poi clic destro sull'app → <em>Apri</em>. Su macOS le nuove versioni si scaricano da questa pagina.</li>
-            <li><b>Linux</b>: rendi eseguibile il file (<code>chmod +x Krypton-Linux-*.AppImage</code>) e aprilo.</li>
-          </ul>
-        </details>
+        <div class="firstrun" id="primo-avvio">
+          <h3>Al primo avvio compare un avviso?</h3>
+          <p>Krypton non è ancora firmato con un certificato, quindi il sistema lo segnala la prima volta che lo apri. L'app non è rovinata: basta dirgli che ti fidi, una volta sola.</p>
+          <div class="firstrun__grid">
+            <div class="firstrun__os" data-os="windows">
+              <strong>Windows</strong>
+              <ol>
+                <li>Apri il file <code>Krypton-Windows-…-Setup.exe</code>.</li>
+                <li>Se compare «Windows ha protetto il PC», clicca <em>Ulteriori informazioni</em>.</li>
+                <li>Poi <em>Esegui comunque</em>.</li>
+              </ol>
+              <small>Le versioni successive si installano da sole.</small>
+            </div>
+            <div class="firstrun__os" data-os="mac">
+              <strong>macOS</strong>
+              <ol>
+                <li>Apri il file .dmg e trascina Krypton in <em>Applicazioni</em>.</li>
+                <li>Apri Krypton: compare «non è possibile verificare lo sviluppatore». Chiudi l'avviso.</li>
+                <li>Vai in <em>Impostazioni di Sistema → Privacy e sicurezza</em>, scorri in fondo e premi <em>Apri comunque</em>, poi conferma con la password del Mac.</li>
+              </ol>
+              <small>Se il pulsante non c'è, nel Terminale: <code>xattr -dr com.apple.quarantine /Applications/Krypton.app</code>. Su Mac le nuove versioni si scaricano da questa pagina: Krypton ti avvisa.</small>
+            </div>
+            <div class="firstrun__os" data-os="linux">
+              <strong>Linux</strong>
+              <ol>
+                <li>Rendi eseguibile il file: <code>chmod +x Krypton-Linux-*.AppImage</code> (o dalle proprietà del file).</li>
+                <li>Aprilo con un doppio clic.</li>
+              </ol>
+              <small>Le versioni successive si installano da sole.</small>
+            </div>
+          </div>
+        </div>
         <p class="center small muted">Tutte le versioni e i file sono anche su <a href="{{RELEASES_URL}}">GitHub</a>.</p>
       </div>
     </section>
